@@ -1,0 +1,27 @@
+---
+layout: default
+title: Blog
+description: Writing by Adam Brzosko on quantum communication, physics and other things.
+---
+<main class="wrap">
+  <header class="page-head">
+    <div class="kicker">Blog</div>
+    <h1>Writing</h1>
+    <p class="lede">Notes on quantum communication, experimental physics and whatever else I am thinking about.</p>
+  </header>
+
+  {% if site.posts.size > 0 %}
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li class="reveal">
+      <div class="date">{{ post.date | date: "%-d %B %Y" }}</div>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {% if post.description %}<p class="excerpt">{{ post.description }}</p>{% else %}<p class="excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="note"><a href="{{ '/blog/feed.xml' | relative_url }}">RSS feed</a></p>
+  {% else %}
+  <p class="note">The first post is on its way.</p>
+  {% endif %}
+</main>

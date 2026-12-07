@@ -1,0 +1,26 @@
+title: Adam Brzosko
+description: >-
+  Adam Brzosko: experimental physicist working on quantum key distribution,
+  single-photon detection and laser sources. PhD, University of Cambridge and
+  Toshiba Research Europe.
+url: "https://adambrzosko.com"
+baseurl: ""
+author: Adam Brzosko
+tagline: Experimental quantum communication
+
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - CNAME
+  - .gitignore

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <rect width="800" height="600" fill="#d9d8d1"/>
+  <g fill="none" stroke="#8c8e94" stroke-width="10" stroke-linejoin="round">
+    <rect x="320" y="240" width="160" height="110" rx="14"/>
+    <path d="M360 240l14-24h52l14 24"/>
+    <circle cx="400" cy="295" r="30"/>
+  </g>
+  <text x="400" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" fill="#6e7076">Photo</text>
+</svg>

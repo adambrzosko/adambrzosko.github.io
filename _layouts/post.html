@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<main class="wrap">
+  <article class="post">
+    <header class="page-head">
+      <div class="kicker">Blog</div>
+      <h1>{{ page.title }}</h1>
+      <div class="post-meta">
+        {{ page.date | date: "%-d %B %Y" }}
+        · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read
+      </div>
+    </header>
+    {{ content }}
+    <a class="back" href="{{ '/blog/' | relative_url }}">&larr; All posts</a>
+  </article>
+</main>

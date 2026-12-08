@@ -19,9 +19,7 @@ bb84: true
       <div class="headshot"><img src="/assets/img/placeholder.svg" alt="Portrait of Adam Brzosko" width="148" height="148"></div>
     </div>
     <p class="lede">
-      I build quantum key distribution systems and take them out of the lab and onto real telecom fibre.
-      My PhD at the University of Cambridge, based at Toshiba Research Europe, covers laser sources,
-      single-photon detection and QKD over installed networks.
+      {% include sections/intro.html %}
     </p>
     <div class="links">
       <a class="btn primary" href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
@@ -49,188 +47,38 @@ bb84: true
 
   <section id="research" class="reveal">
     <h2>Research</h2>
-    <p>
-      Quantum key distribution lets two parties share encryption keys whose security rests on physics rather than
-      on how hard a maths problem is. My PhD, supervised by Prof. Richard Penty at Cambridge on an EPSRC ICASE
-      studentship with Toshiba, is about making it work on the networks that are already in the ground.
-      The work falls into three threads.
-    </p>
-
-    <!-- PLACEHOLDER: two research photos (lab bench, field deployment). Delete this block if you prefer none. -->
-    <div class="photo-row">
-      <figure class="photo">
-        <img src="/assets/img/placeholder.svg" alt="Placeholder: lab photo" width="800" height="600" loading="lazy" decoding="async">
-        <figcaption>Caption for the first photo.</figcaption>
-      </figure>
-      <figure class="photo">
-        <img src="/assets/img/placeholder.svg" alt="Placeholder: field deployment photo" width="800" height="600" loading="lazy" decoding="async">
-        <figcaption>Caption for the second photo.</figcaption>
-      </figure>
-    </div>
-
-    <div class="thread">
-      <h3>Coherent QKD on deployed networks</h3>
-      <p>
-        Twin-field QKD over installed telecom fibre, including a 254 km link between Frankfurt and Kehl
-        that used practical semiconductor detectors. I prototyped parts of the system and took part in the
-        field deployment. The results were published in <em>Nature</em>.
-      </p>
-    </div>
-
-    <div class="thread">
-      <h3>Metro-scale QKD in multimode fibre</h3>
-      <p>
-        Many cities already have multimode fibre in the ground, but QKD is normally built around single-mode fibre.
-        My first-author work shows how to adapt multimode links for metropolitan-scale QKD with
-        state-of-the-art transmitters.
-      </p>
-    </div>
-
-    <div class="thread">
-      <h3>Phase randomisation and quantum random numbers</h3>
-      <p>
-        Injecting superluminescent diode light into gain-switched lasers randomises the phase of each pulse at 10 GHz,
-        beyond the laser's own phase-diffusion limit. The work led to an <em>APL Photonics</em> paper and a filed patent,
-        and it feeds directly into fast quantum random number generation.
-      </p>
-    </div>
+    {% include sections/research.html %}
   </section>
 
   <section id="publications" class="reveal">
     <h2>Publications</h2>
-
-    <div class="pub">
-      <div class="title">Metro-scale QKD using multimode fiber <span class="tag">first author</span></div>
-      <div class="meta">A. Brzosko, R. I. Woodward, Y. S. Lo, M. Pittaluga, P. R. Smith, J. F. Dynes, et al.<br>
-        <em>Optica Quantum</em> 2(5), 365-370 (2024) · <a href="https://arxiv.org/abs/2410.18646">arXiv:2410.18646</a></div>
-    </div>
-
-    <div class="pub">
-      <div class="title">Phase-randomized laser pulse generation at 10 GHz for quantum photonic applications <span class="tag">2nd author</span></div>
-      <div class="meta">Y. S. Lo, A. H. Brzosko, P. R. Smith, R. I. Woodward, D. G. Marangon, J. F. Dynes, et al.<br>
-        <em>APL Photonics</em> 11(8), 086111 (2026) ·
-        <a href="https://pubs.aip.org/aip/app/article/11/8/086111/3400635/Phase-randomized-laser-pulse-generation-at-10-GHz">Paper</a> ·
-        <a href="https://arxiv.org/abs/2601.04031">arXiv:2601.04031</a><br>
-        A patent has been filed on this work.</div>
-    </div>
-
-    <div class="pub">
-      <div class="title">Long-distance coherent quantum communications in deployed telecom networks <span class="tag">3rd author</span></div>
-      <div class="meta">M. Pittaluga, Y. S. Lo, A. Brzosko, R. I. Woodward, D. Scalcon, M. S. Winnel, et al.<br>
-        <em>Nature</em> 640, 911-917 (2025) · <a href="https://doi.org/10.1038/s41586-025-08801-w">doi:10.1038/s41586-025-08801-w</a></div>
-    </div>
-
-    <h3 style="margin-top:30px; font-size:16px; color:var(--muted);">Selected talks</h3>
-    <ul class="plain">
-      <li><span class="when">2026</span> CLEO: <em>Overcoming the Phase Diffusion Limit in a Semiconductor Laser-based QRNG</em></li>
-      <li><span class="when">2026</span> Quantum 2.0: <em>Phase Randomization of DFB Laser Pulses Beyond the Diffusion Limit</em></li>
-      <li><span class="when">2025</span> Quantum 2.0: <em>Quantum Key Distribution in Multimode Fiber on Metropolitan-scale Distances</em></li>
-    </ul>
-    <p style="margin-top:14px;">Full list on <a href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>.</p>
+    {% include sections/publications.html %}
   </section>
 
   <section id="projects" class="reveal">
     <h2>Projects</h2>
-    <div class="grid">
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/Project-Mach-1">Project Mach 1</a></h3>
-        <p>Avionics for a high-powered rocket with the Imperial College Space Society: ground control, flight computer and parachute deployment. I designed the PCBs in KiCad and the 3D-printed parts.</p>
-        <div class="lang">C · KiCad · CAD</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/Cd-MOT">Cd-MOT</a></h3>
-        <p>Magneto-optical trapping of cadmium, from my cold-atom research at Imperial.</p>
-        <div class="lang">Jupyter</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/OpticalNetworkDesign">Optical Network Design</a></h3>
-        <p>Design and analysis of optical networks: the classical side of the quantum network question.</p>
-        <div class="lang">Jupyter</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/QuadraticVoting">Quadratic Voting</a></h3>
-        <p>An implementation of quadratic voting in Rust.</p>
-        <div class="lang">Rust</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/ml-htt-methods">Higgs to tau tau with ML</a></h3>
-        <p>Machine learning to separate the decay channels of Higgs bosons decaying to tau pairs. The code behind my MSci thesis, written with CERN collaborators.</p>
-        <div class="lang">Python · TensorFlow</div>
-      </div>
-    </div>
-    <p style="margin-top:18px;">More on <a href="https://github.com/adambrzosko">GitHub</a>.</p>
+    {% include sections/projects.html %}
   </section>
 
   <section id="background" class="reveal">
     <h2>Background</h2>
-    <ul class="plain">
-      <li><span class="when">2022 - 26</span> <strong>PhD</strong>, University of Cambridge, with Toshiba Research Europe</li>
-      <li><span class="when">2018 - 22</span> <strong>MSci Physics</strong>, Imperial College London. Thesis on machine learning for Higgs boson tau decay channels</li>
-      <li><span class="when">2022</span> Summer research on a magneto-optical trap for AlF molecules (Dr Truppe's group, Imperial)</li>
-      <li><span class="when">2021</span> Quantum walk approach to the Shortest Vector Problem (Prof. Ling's group, Imperial)</li>
-    </ul>
-    <p class="note">
-      Tools: free-space and fibre optics, lasers, modulators, single-photon detectors,
-      oscilloscopes, AWGs, VNAs and PCB design. Python (instrumentation, machine learning in TensorFlow, large datasets), Rust, the C family and Unix.
-    </p>
+    {% include sections/background.html %}
   </section>
 
   <section id="beyond" class="reveal">
     <h2>Beyond the lab</h2>
-    <ul class="plain">
-      <li><span class="when">2022 - 25</span> Student investor at <strong>Creator Fund</strong>, a pre-seed deep-tech VC: technical due diligence and founder calls.</li>
-      <li><span class="when">2021 - 22</span> Student ambassador for <strong>Entrepreneur First</strong>, second Imperial cohort.</li>
-      <li><span class="when">2022</span> <strong>Polkadot Blockchain Academy</strong>, Cambridge, taught by Gavin Wood. One of 2 to 3 students among 55 software engineers from 18 countries.</li>
-      <li><span class="when">2021 - 22</span> Organiser of the <strong>LEOHack</strong> and <strong>Making for the Moon</strong> space hackathons, with partners including ESA BIC, BAE Systems and SpaceBit.</li>
-    </ul>
-    <p class="note">
-      Qualifications: Sailplane Pilot Licence (SPL), RYA Yachtmaster, BSAC scuba diver, full amateur radio licence.<br>
-      Languages: Polish (native), English (fluent), Spanish (communicative), German (basic).
-    </p>
+    {% include sections/beyond.html %}
   </section>
 
   <!-- PLACEHOLDER: hobbies. Copy or delete cards as needed; each has a photo, a title and a line or two. -->
   <section id="hobbies" class="reveal">
     <h2>Outside work</h2>
-    <p>A short line introducing what you do when you are not in the lab.</p>
-    <div class="grid three">
-      <div class="card photo-card">
-        <figure class="photo"><img src="/assets/img/placeholder.svg" alt="Placeholder: hobby photo" width="800" height="600" loading="lazy" decoding="async"></figure>
-        <div class="body">
-          <h3>Hobby one</h3>
-          <p>One or two sentences about it.</p>
-        </div>
-      </div>
-      <div class="card photo-card">
-        <figure class="photo"><img src="/assets/img/placeholder.svg" alt="Placeholder: hobby photo" width="800" height="600" loading="lazy" decoding="async"></figure>
-        <div class="body">
-          <h3>Hobby two</h3>
-          <p>One or two sentences about it.</p>
-        </div>
-      </div>
-      <div class="card photo-card">
-        <figure class="photo"><img src="/assets/img/placeholder.svg" alt="Placeholder: hobby photo" width="800" height="600" loading="lazy" decoding="async"></figure>
-        <div class="body">
-          <h3>Hobby three</h3>
-          <p>One or two sentences about it.</p>
-        </div>
-      </div>
-    </div>
+    {% include sections/hobbies.html %}
   </section>
 
   <section id="contact" class="reveal">
     <h2>Contact</h2>
-    <p>
-      I am looking for experimental and applied research roles in quantum technologies and AI for science,
-      and I am happy to relocate. Email is the quickest way to reach me.
-    </p>
-    <p>
-      <!-- Replace with a long-lasting address before publishing: the cam.ac.uk address will stop working after graduation. -->
-      Email: <a href="mailto:ab2967@cam.ac.uk">ab2967@cam.ac.uk</a><br>
-      <a href="https://www.linkedin.com/in/adam-brzosko/">LinkedIn</a> ·
-      <a href="https://github.com/adambrzosko">GitHub</a> ·
-      <a href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
-    </p>
+    {% include sections/contact.html %}
   </section>
 
 </main>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<script>
+  document.documentElement.classList.add('js');
+  try { var w = localStorage.getItem('retro-wall'); if (w) document.documentElement.dataset.wall = w; } catch (e) {}
+</script>
+<link rel="stylesheet" href="{{ '/assets/css/retro.css' | relative_url }}">
+</head>
+<body>
+{% assign windows = "about|Welcome.txt|doc,research|Research|folder,publications|Publications|doc,projects|Projects|folder,background|Background|doc,beyond|Beyond the lab|doc,hobbies|Outside work|folder,contact|Contact|mail,qkd|BB84.exe|app" | split: "," %}
+
+<div class="desktop" id="desktop">
+  <div class="wall-sun" aria-hidden="true"></div>
+  <div class="wall-grid" aria-hidden="true"></div>
+
+  <!-- Desktop icons -->
+  <ul class="icons" aria-label="Desktop">
+    {% for w in windows %}{% assign p = w | split: "|" %}
+    <li><a class="icon" href="#{{ p[0] }}" data-open="{{ p[0] }}"><span class="ico ico-{{ p[2] }}" aria-hidden="true"></span><span class="label">{{ p[1] }}</span></a></li>
+    {% endfor %}
+    {% if site.posts.size > 0 %}<li><a class="icon" href="{{ '/blog/' | relative_url }}"><span class="ico ico-globe" aria-hidden="true"></span><span class="label">Blog</span></a></li>{% endif %}
+    <li><a class="icon" href="{{ '/' | relative_url }}"><span class="ico ico-globe" aria-hidden="true"></span><span class="label">Modern site</span></a></li>
+  </ul>
+
+  {{ content }}
+
+  <!-- Start menu -->
+  <div class="start-menu win-face" id="start-menu" hidden>
+    <div class="start-banner"><span>Adam<b>OS</b> 98</span></div>
+    <ul>
+      {% for w in windows %}{% assign p = w | split: "|" %}
+      <li><a href="#{{ p[0] }}" data-open="{{ p[0] }}"><span class="ico ico-sm ico-{{ p[2] }}" aria-hidden="true"></span>{{ p[1] }}</a></li>
+      {% endfor %}
+      <li class="sep" role="separator"></li>
+      <li><button type="button" id="wall-toggle"><span class="ico ico-sm ico-paint" aria-hidden="true"></span>Wallpaper: <span id="wall-name">Teal</span></button></li>
+      <li><a href="{{ '/' | relative_url }}"><span class="ico ico-sm ico-globe" aria-hidden="true"></span>Shut down (back to modern site)</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- Taskbar -->
+<div class="taskbar win-face">
+  <button class="start btn98" id="start-btn" type="button" aria-expanded="false" aria-controls="start-menu"><span class="start-logo" aria-hidden="true"></span>Start</button>
+  <div class="tasks" id="tasks"></div>
+  <div class="tray bevel-in"><span id="clock">--:--</span></div>
+</div>
+
+<script src="{{ '/assets/js/retro.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/bb84.js' | relative_url }}" defer></script>
+</body>
+</html>

@@ -1,84 +1,128 @@
 ---
-layout: default
-bb84: true
+layout: retro
 ---
-<!--
-  PHOTOS: every image below points at /assets/img/placeholder.svg.
-  Put your photos in assets/img/ (around 1600px on the long side, JPEG or WebP, under 400 KB)
-  and change the src and alt. Search this file for "PLACEHOLDER" to find them all.
--->
-<main class="wrap" id="top">
 
-  <header class="hero">
-    <div class="hero-top">
-      <div class="hero-text">
-        <div class="kicker">Experimental quantum communication</div>
+<section class="win" id="win-about" data-win="about" data-title="Welcome.txt" data-ico="doc" style="--w:520px; top:40px; left:150px" aria-labelledby="t-about">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-about">Welcome.txt</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    <div class="about">
+      <!-- PLACEHOLDER: headshot -->
+      <img class="about-photo" src="/assets/img/placeholder.svg" alt="Portrait of Adam Brzosko" width="96" height="96">
+      <div>
         <h1>Adam Brzosko</h1>
+        <p class="kicker">Experimental quantum communication</p>
       </div>
-      <!-- PLACEHOLDER: headshot, square crop -->
-      <div class="headshot"><img src="/assets/img/placeholder.svg" alt="Portrait of Adam Brzosko" width="148" height="148"></div>
     </div>
-    <p class="lede">
+    <div class="marquee" aria-hidden="true"><span>★ Welcome to my homepage! ★ Best viewed at 800×600 ★ Now with 100% more single photons ★ Sign my guestbook (email works too) ★</span></div>
+    <p>
       {% include sections/intro.html %}
     </p>
-    <div class="links">
-      <a class="btn primary" href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
-      <a class="btn" href="https://github.com/adambrzosko">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/adam-brzosko/">LinkedIn</a>
-    </div>
+    <p class="links98">
+      <a class="btn98 linkbtn" href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
+      <a class="btn98 linkbtn" href="https://github.com/adambrzosko">GitHub</a>
+      <a class="btn98 linkbtn" href="https://www.linkedin.com/in/adam-brzosko/">LinkedIn</a>
+    </p>
+    <p class="hint">Double-click the icons on the desktop, or use the Start menu. <span class="construction">🚧 Under construction since 1998 🚧</span></p>
+    <p class="hint">You have visited this page <b id="visits">1</b> time(s).</p>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Ready</span></div>
+</section>
 
-    <!-- Interactive BB84 demo, drawn by assets/js/bb84.js. Hidden when JavaScript is off. -->
-    <div class="qkd" aria-label="Animated demonstration of the BB84 quantum key distribution protocol">
-      <div class="qkd-frame">
-        <canvas id="bb84" title="Click to pause or play"></canvas>
-        <div class="qkd-bar">
-          <span class="qkd-key" id="bb84-key" aria-live="off"></span>
-          <span class="qkd-stat">Error rate <strong id="bb84-qber">0%</strong></span>
-          <button class="btn small" id="bb84-eve" type="button" aria-pressed="false">Add eavesdropper</button>
-        </div>
-      </div>
-      <p class="qkd-caption">
-        BB84 in miniature. Alice sends single photons polarised in a random basis, Bob measures in a random basis,
-        and they keep only the bits where the bases match. Add an eavesdropper and about a quarter of the kept bits
-        come out wrong, which is how the intrusion gets caught.
-      </p>
-    </div>
-  </header>
-
-  <section id="research" class="reveal">
-    <h2>Research</h2>
+<section class="win" id="win-research" data-win="research" data-title="Research" data-ico="folder" style="--w:560px; top:90px; left:180px" hidden aria-labelledby="t-research">
+  <div class="titlebar"><span class="ico ico-sm ico-folder" aria-hidden="true"></span><h2 id="t-research">Research</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
     {% include sections/research.html %}
-  </section>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Research</span></div>
+</section>
 
-  <section id="publications" class="reveal">
-    <h2>Publications</h2>
+<section class="win" id="win-publications" data-win="publications" data-title="Publications" data-ico="doc" style="--w:600px; top:140px; left:220px" hidden aria-labelledby="t-publications">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-publications">Publications</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
     {% include sections/publications.html %}
-  </section>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Publications</span></div>
+</section>
 
-  <section id="projects" class="reveal">
-    <h2>Projects</h2>
+<section class="win" id="win-projects" data-win="projects" data-title="Projects" data-ico="folder" style="--w:640px; top:170px; left:250px" hidden aria-labelledby="t-projects">
+  <div class="titlebar"><span class="ico ico-sm ico-folder" aria-hidden="true"></span><h2 id="t-projects">Projects</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
     {% include sections/projects.html %}
-  </section>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Projects</span></div>
+</section>
 
-  <section id="background" class="reveal">
-    <h2>Background</h2>
+<section class="win" id="win-background" data-win="background" data-title="Background" data-ico="doc" style="--w:560px; top:200px; left:280px" hidden aria-labelledby="t-background">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-background">Background</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
     {% include sections/background.html %}
-  </section>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Background</span></div>
+</section>
 
-  <section id="beyond" class="reveal">
-    <h2>Beyond the lab</h2>
+<section class="win" id="win-beyond" data-win="beyond" data-title="Beyond the lab" data-ico="doc" style="--w:560px; top:230px; left:300px" hidden aria-labelledby="t-beyond">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-beyond">Beyond the lab</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
     {% include sections/beyond.html %}
-  </section>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Beyond the lab</span></div>
+</section>
 
-  <!-- PLACEHOLDER: hobbies. Copy or delete cards as needed; each has a photo, a title and a line or two. -->
-  <section id="hobbies" class="reveal">
-    <h2>Outside work</h2>
+<section class="win" id="win-hobbies" data-win="hobbies" data-title="Outside work" data-ico="folder" style="--w:620px; top:120px; left:330px" hidden aria-labelledby="t-hobbies">
+  <div class="titlebar"><span class="ico ico-sm ico-folder" aria-hidden="true"></span><h2 id="t-hobbies">Outside work</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
     {% include sections/hobbies.html %}
-  </section>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Outside work</span></div>
+</section>
 
-  <section id="contact" class="reveal">
-    <h2>Contact</h2>
+<section class="win" id="win-contact" data-win="contact" data-title="Contact" data-ico="mail" style="--w:460px; top:260px; left:360px" hidden aria-labelledby="t-contact">
+  <div class="titlebar"><span class="ico ico-sm ico-mail" aria-hidden="true"></span><h2 id="t-contact">Contact</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
     {% include sections/contact.html %}
-  </section>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Contact</span></div>
+</section>
 
-</main>
+<section class="win" id="win-qkd" data-win="qkd" data-title="BB84.exe" data-ico="app" style="--w:560px; top:330px; left:560px" aria-labelledby="t-qkd">
+  <div class="titlebar"><span class="ico ico-sm ico-app" aria-hidden="true"></span><h2 id="t-qkd">BB84.exe</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    <div class="qkd">
+      <canvas id="bb84" title="Click to pause or play"></canvas>
+      <div class="qkd-bar">
+        <span class="qkd-key" id="bb84-key"></span>
+        <span class="qkd-stat">Error rate <strong id="bb84-qber">0%</strong></span>
+        <button class="btn98" id="bb84-eve" type="button" aria-pressed="false">Add eavesdropper</button>
+      </div>
+      <p class="hint">Alice sends single photons in a random basis, Bob measures in a random basis, and they keep the bits where the bases match. An eavesdropper causes about 25% errors in the kept key.</p>
+    </div>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Click the fibre to pause</span></div>
+</section>

@@ -23,7 +23,7 @@
     <li><a class="icon" href="#{{ p[0] }}" data-open="{{ p[0] }}"><span class="ico ico-{{ p[2] }}" aria-hidden="true"></span><span class="label">{{ p[1] }}</span></a></li>
     {% endfor %}
     {% if site.posts.size > 0 %}<li><a class="icon" href="{{ '/blog/' | relative_url }}"><span class="ico ico-globe" aria-hidden="true"></span><span class="label">Blog</span></a></li>{% endif %}
-    <li><a class="icon" href="{{ '/' | relative_url }}"><span class="ico ico-globe" aria-hidden="true"></span><span class="label">Modern site</span></a></li>
+    <li><a class="icon" href="{{ '/modern/' | relative_url }}"><span class="ico ico-globe" aria-hidden="true"></span><span class="label">Modern site</span></a></li>
   </ul>
 
   {{ content }}
@@ -37,7 +37,7 @@
       {% endfor %}
       <li class="sep" role="separator"></li>
       <li><button type="button" id="wall-toggle"><span class="ico ico-sm ico-paint" aria-hidden="true"></span>Wallpaper: <span id="wall-name">Teal</span></button></li>
-      <li><a href="{{ '/' | relative_url }}"><span class="ico ico-sm ico-globe" aria-hidden="true"></span>Shut down (back to modern site)</a></li>
+      <li><a href="{{ '/modern/' | relative_url }}"><span class="ico ico-sm ico-globe" aria-hidden="true"></span>Shut down (back to modern site)</a></li>
     </ul>
   </div>
 </div>

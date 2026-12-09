@@ -19,14 +19,14 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="{{ '/' | relative_url }}#top">Adam Brzosko</a>
-    <a href="{{ '/' | relative_url }}#research">Research</a>
-    <a href="{{ '/' | relative_url }}#publications">Publications</a>
-    <a href="{{ '/' | relative_url }}#projects">Projects</a>
-    <a href="{{ '/' | relative_url }}#hobbies">Outside work</a>
+    <a class="brand" href="{{ '/modern/' | relative_url }}#top">Adam Brzosko</a>
+    <a href="{{ '/modern/' | relative_url }}#research">Research</a>
+    <a href="{{ '/modern/' | relative_url }}#publications">Publications</a>
+    <a href="{{ '/modern/' | relative_url }}#projects">Projects</a>
+    <a href="{{ '/modern/' | relative_url }}#hobbies">Outside work</a>
     {%- comment -%} The Blog link appears automatically once there is at least one post in _posts/. {%- endcomment -%}
     {% if site.posts.size > 0 %}<a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} class="active"{% endif %}>Blog</a>{% endif %}
-    <a href="{{ '/' | relative_url }}#contact">Contact</a>
+    <a href="{{ '/modern/' | relative_url }}#contact">Contact</a>
     <button class="theme-toggle" type="button" aria-label="Switch colour theme">Auto</button>
   </div>
 </nav>
@@ -34,7 +34,7 @@
 {{ content }}
 
 <footer>
-  <div class="wrap">&copy; {{ 'now' | date: '%Y' }} Adam Brzosko · <a href="{{ '/retro/' | relative_url }}">Visit the 1998 edition</a></div>
+  <div class="wrap">&copy; {{ 'now' | date: '%Y' }} Adam Brzosko · <a href="{{ '/' | relative_url }}">Visit the 1998 edition</a></div>
 </footer>
 
 <dialog class="lightbox" aria-label="Photo viewer"><img alt=""><p></p></dialog>

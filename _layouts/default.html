@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<script>
+  /* Set the theme before first paint so there is no flash. */
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') d.dataset.theme = t; } catch (e) {}
+  })();
+</script>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="{{ '/modern/' | relative_url }}#top">Adam Brzosko</a>
+    <a href="{{ '/modern/' | relative_url }}#research">Research</a>
+    <a href="{{ '/modern/' | relative_url }}#publications">Publications</a>
+    <a href="{{ '/modern/' | relative_url }}#projects">Projects</a>
+    <a href="{{ '/modern/' | relative_url }}#hobbies">Outside work</a>
+    {%- comment -%} The Blog link appears automatically once there is at least one post in _posts/. {%- endcomment -%}
+    {% if site.posts.size > 0 %}<a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} class="active"{% endif %}>Blog</a>{% endif %}
+    <a href="{{ '/modern/' | relative_url }}#contact">Contact</a>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme">Auto</button>
+  </div>
+</nav>
+
+{{ content }}
+
+<footer>
+  <div class="wrap">&copy; {{ 'now' | date: '%Y' }} Adam Brzosko · <a href="{{ '/' | relative_url }}">Visit the 1998 edition</a></div>
+</footer>
+
+<dialog class="lightbox" aria-label="Photo viewer"><img alt=""><p></p></dialog>
+<script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+{% if page.bb84 %}<script src="{{ '/assets/js/bb84.js' | relative_url }}" defer></script>{% endif %}
+</body>
+</html>

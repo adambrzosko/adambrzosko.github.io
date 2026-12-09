@@ -1,0 +1,85 @@
+---
+layout: default
+bb84: true
+title: Modern edition
+---
+<!--
+  PHOTOS: every image below points at /assets/img/placeholder.svg.
+  Put your photos in assets/img/ (around 1600px on the long side, JPEG or WebP, under 400 KB)
+  and change the src and alt. Search this file for "PLACEHOLDER" to find them all.
+-->
+<main class="wrap" id="top">
+
+  <header class="hero">
+    <div class="hero-top">
+      <div class="hero-text">
+        <div class="kicker">Experimental quantum communication</div>
+        <h1>Adam Brzosko</h1>
+      </div>
+      <!-- PLACEHOLDER: headshot, square crop -->
+      <div class="headshot"><img src="/assets/img/placeholder.svg" alt="Portrait of Adam Brzosko" width="148" height="148"></div>
+    </div>
+    <p class="lede">
+      {% include sections/intro.html %}
+    </p>
+    <div class="links">
+      <a class="btn primary" href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
+      <a class="btn" href="https://github.com/adambrzosko">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/adam-brzosko/">LinkedIn</a>
+    </div>
+
+    <!-- Interactive BB84 demo, drawn by assets/js/bb84.js. Hidden when JavaScript is off. -->
+    <div class="qkd" aria-label="Animated demonstration of the BB84 quantum key distribution protocol">
+      <div class="qkd-frame">
+        <canvas id="bb84" title="Click to pause or play"></canvas>
+        <div class="qkd-bar">
+          <span class="qkd-key" id="bb84-key" aria-live="off"></span>
+          <span class="qkd-stat">Error rate <strong id="bb84-qber">0%</strong></span>
+          <button class="btn small" id="bb84-eve" type="button" aria-pressed="false">Add eavesdropper</button>
+        </div>
+      </div>
+      <p class="qkd-caption">
+        BB84 in miniature. Alice sends single photons polarised in a random basis, Bob measures in a random basis,
+        and they keep only the bits where the bases match. Add an eavesdropper and about a quarter of the kept bits
+        come out wrong, which is how the intrusion gets caught.
+      </p>
+    </div>
+  </header>
+
+  <section id="research" class="reveal">
+    <h2>Research</h2>
+    {% include sections/research.html %}
+  </section>
+
+  <section id="publications" class="reveal">
+    <h2>Publications</h2>
+    {% include sections/publications.html %}
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2>Projects</h2>
+    {% include sections/projects.html %}
+  </section>
+
+  <section id="background" class="reveal">
+    <h2>Background</h2>
+    {% include sections/background.html %}
+  </section>
+
+  <section id="beyond" class="reveal">
+    <h2>Beyond the lab</h2>
+    {% include sections/beyond.html %}
+  </section>
+
+  <!-- PLACEHOLDER: hobbies. Copy or delete cards as needed; each has a photo, a title and a line or two. -->
+  <section id="hobbies" class="reveal">
+    <h2>Outside work</h2>
+    {% include sections/hobbies.html %}
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Contact</h2>
+    {% include sections/contact.html %}
+  </section>
+
+</main>

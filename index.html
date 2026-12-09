@@ -1,269 +1,128 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Adam Brzosko | Experimental quantum communication</title>
-<meta name="description" content="Adam Brzosko: experimental physicist working on quantum key distribution, single-photon detection and laser sources. PhD, University of Cambridge and Toshiba Research Europe.">
-<style>
-  :root {
-    --bg: #fafaf7;
-    --fg: #1c1d21;
-    --muted: #5d6068;
-    --line: #e2e1da;
-    --accent: #1b5e8f;
-    --card: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #111316;
-      --fg: #e8e8e4;
-      --muted: #9a9da5;
-      --line: #2a2d33;
-      --accent: #7ab8e6;
-      --card: #181b1f;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--fg);
-    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
-  nav {
-    position: sticky; top: 0; z-index: 10;
-    background: color-mix(in srgb, var(--bg) 88%, transparent);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line);
-  }
-  nav .wrap { display: flex; gap: 22px; padding: 14px 24px; font-size: 15px; flex-wrap: wrap; }
-  nav .brand { font-weight: 650; color: var(--fg); margin-right: auto; }
-  nav a { color: var(--muted); }
-  nav a:hover { color: var(--fg); text-decoration: none; }
-  header.hero { padding: 84px 0 56px; }
-  .kicker { color: var(--accent); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
-  h1 { font-size: clamp(38px, 7vw, 56px); line-height: 1.1; margin: 10px 0 18px; letter-spacing: -0.02em; }
-  .lede { font-size: 20px; color: var(--muted); max-width: 640px; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-  .btn {
-    display: inline-block; padding: 9px 16px; border: 1px solid var(--line); border-radius: 8px;
-    background: var(--card); color: var(--fg); font-size: 15px;
-  }
-  .btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
-  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-  .btn.primary:hover { color: var(--bg); opacity: .9; }
-  section { padding: 44px 0; border-top: 1px solid var(--line); }
-  h2 { font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 22px; font-weight: 650; }
-  h3 { font-size: 19px; margin: 0 0 4px; line-height: 1.35; }
-  p { margin: 0 0 14px; }
-  .thread { margin-bottom: 26px; }
-  .thread p { color: var(--muted); margin: 6px 0 0; }
-  .pub { padding: 14px 0; border-bottom: 1px solid var(--line); }
-  .pub:last-child { border-bottom: 0; }
-  .pub .title { font-weight: 600; }
-  .pub .meta { color: var(--muted); font-size: 15px; }
-  .tag {
-    display: inline-block; font-size: 12px; padding: 1px 8px; margin-left: 6px; border-radius: 99px;
-    border: 1px solid var(--line); color: var(--muted); vertical-align: 2px; white-space: nowrap;
-  }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
-  .card h3 { font-size: 17px; }
-  .card p { color: var(--muted); font-size: 15.5px; margin: 6px 0 0; }
-  .card .lang { font-size: 13px; color: var(--muted); margin-top: 10px; }
-  ul.plain { list-style: none; padding: 0; margin: 0; }
-  ul.plain li { padding: 7px 0; }
-  ul.plain .when { color: var(--muted); font-size: 15px; display: inline-block; min-width: 92px; }
-  footer { padding: 36px 0 60px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
-  @media (max-width: 520px) {
-    nav .wrap { gap: 14px; font-size: 14px; }
-    header.hero { padding: 56px 0 40px; }
-  }
-</style>
-</head>
-<body>
+---
+layout: retro
+---
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top">Adam Brzosko</a>
-    <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="#projects">Projects</a>
-    <a href="#beyond">Beyond the lab</a>
-    <a href="#contact">Contact</a>
+<section class="win" id="win-about" data-win="about" data-title="Welcome.txt" data-ico="doc" style="--w:520px; top:40px; left:150px" aria-labelledby="t-about">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-about">Welcome.txt</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
   </div>
-</nav>
-
-<main class="wrap" id="top">
-
-  <header class="hero">
-    <div class="kicker">Experimental quantum communication</div>
-    <h1>Adam Brzosko</h1>
-    <p class="lede">
-      Experimental physicist building and deploying quantum key distribution systems.
-      PhD at the University of Cambridge, based at Toshiba Research Europe.
-      I work on laser sources, single-photon detection and QKD over installed telecom fibre.
-    </p>
-    <div class="links">
-      <a class="btn primary" href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
-      <a class="btn" href="https://github.com/adambrzosko">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/adam-brzosko/">LinkedIn</a>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    <div class="about">
+      <!-- PLACEHOLDER: headshot -->
+      <img class="about-photo" src="/assets/img/placeholder.svg" alt="Portrait of Adam Brzosko" width="96" height="96">
+      <div>
+        <h1>Adam Brzosko</h1>
+        <p class="kicker">Experimental quantum communication</p>
+      </div>
     </div>
-  </header>
-
-  <section id="research">
-    <h2>Research</h2>
+    <div class="marquee" aria-hidden="true"><span>★ Welcome to my homepage! ★ Best viewed at 800×600 ★ Now with 100% more single photons ★ Sign my guestbook (email works too) ★</span></div>
     <p>
-      My PhD, supervised by Prof. Richard Penty at Cambridge under an EPSRC ICASE studentship with Toshiba,
-      is about making quantum-secure communication practical on real networks.
-      The work falls into three threads.
+      {% include sections/intro.html %}
     </p>
-
-    <div class="thread">
-      <h3>Coherent QKD on deployed networks</h3>
-      <p>
-        Twin-field QKD over installed telecom fibre, including a 254 km link between Frankfurt and Kehl
-        using semiconductor detectors. I prototyped parts of the system and took part in the field deployment.
-      </p>
-    </div>
-
-    <div class="thread">
-      <h3>Metro-scale QKD in multimode fibre</h3>
-      <p>
-        First-author work on adapting multimode fibre, which is already installed in many cities,
-        for metropolitan-scale QKD with state-of-the-art transmitters.
-      </p>
-    </div>
-
-    <div class="thread">
-      <h3>Phase randomisation and quantum random numbers</h3>
-      <p>
-        Phase randomisation of gain-switched laser pulses at 10 GHz by injecting
-        superluminescent diode emission, which pushes past the phase-diffusion limit of the laser.
-        The work led to an APL Photonics paper and a filed patent, and it links directly to quantum random number generation.
-      </p>
-    </div>
-  </section>
-
-  <section id="publications">
-    <h2>Publications</h2>
-
-    <div class="pub">
-      <div class="title">Metro-scale QKD using multimode fiber <span class="tag">first author</span></div>
-      <div class="meta">A. Brzosko, R. I. Woodward, Y. S. Lo, M. Pittaluga, P. R. Smith, J. F. Dynes, et al.<br>
-        <em>Optica Quantum</em> 2(5), 365-370 (2024) · <a href="https://arxiv.org/abs/2410.18646">arXiv:2410.18646</a></div>
-    </div>
-
-    <div class="pub">
-      <div class="title">Phase-randomized laser pulse generation at 10 GHz for quantum photonic applications <span class="tag">2nd author</span></div>
-      <div class="meta">Y. S. Lo, A. H. Brzosko, P. R. Smith, R. I. Woodward, D. G. Marangon, J. F. Dynes, et al.<br>
-        <em>APL Photonics</em> 11(8), 086111 (2026) ·
-        <a href="https://pubs.aip.org/aip/app/article/11/8/086111/3400635/Phase-randomized-laser-pulse-generation-at-10-GHz">Paper</a> ·
-        <a href="https://arxiv.org/abs/2601.04031">arXiv:2601.04031</a><br>
-        A patent has been filed on this work.</div>
-    </div>
-
-    <div class="pub">
-      <div class="title">Long-distance coherent quantum communications in deployed telecom networks <span class="tag">3rd author</span></div>
-      <div class="meta">M. Pittaluga, Y. S. Lo, A. Brzosko, R. I. Woodward, D. Scalcon, M. S. Winnel, et al.<br>
-        <em>Nature</em> 640, 911-917 (2025) · <a href="https://doi.org/10.1038/s41586-025-08801-w">doi:10.1038/s41586-025-08801-w</a></div>
-    </div>
-
-    <h3 style="margin-top:30px; font-size:16px; color:var(--muted);">Selected talks</h3>
-    <ul class="plain">
-      <li><span class="when">2026</span> CLEO: <em>Overcoming the Phase Diffusion Limit in a Semiconductor Laser-based QRNG</em></li>
-      <li><span class="when">2026</span> Quantum 2.0: <em>Phase Randomization of DFB Laser Pulses Beyond the Diffusion Limit</em></li>
-      <li><span class="when">2025</span> Quantum 2.0: <em>Quantum Key Distribution in Multimode Fiber on Metropolitan-scale Distances</em></li>
-    </ul>
-    <p style="margin-top:14px;">Full list on <a href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>.</p>
-  </section>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="grid">
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/Project-Mach-1">Project Mach 1</a></h3>
-        <p>High-powered rocketry avionics with the Imperial College Space Society: ground control module, flight computer and parachute deployer. My part was PCB design in KiCad and 3D-printed parts.</p>
-        <div class="lang">C · KiCad · CAD</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/Cd-MOT">Cd-MOT</a></h3>
-        <p>Cadmium magneto-optical trap work, from my cold-atom research at Imperial.</p>
-        <div class="lang">Jupyter</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/OpticalNetworkDesign">Optical Network Design</a></h3>
-        <p>Design and analysis of optical networks, the classical side of the quantum network question.</p>
-        <div class="lang">Jupyter</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/QuadraticVoting">Quadratic Voting</a></h3>
-        <p>An implementation of quadratic voting written in Rust.</p>
-        <div class="lang">Rust</div>
-      </div>
-      <div class="card">
-        <h3><a href="https://github.com/adambrzosko/ml-htt-methods">Higgs to tau tau with ML</a></h3>
-        <p>Machine learning for separating Higgs boson tau decay channels, the code behind my MSci thesis with CERN collaborators.</p>
-        <div class="lang">Python · TensorFlow</div>
-      </div>
-    </div>
-    <p style="margin-top:18px;">More on <a href="https://github.com/adambrzosko">GitHub</a>.</p>
-  </section>
-
-  <section id="background">
-    <h2>Background</h2>
-    <ul class="plain">
-      <li><span class="when">2022 - 26</span> <strong>PhD</strong>, University of Cambridge, with Toshiba Research Europe</li>
-      <li><span class="when">2018 - 22</span> <strong>MSci Physics</strong>, Imperial College London. Thesis on machine learning for Higgs boson tau decay channels</li>
-      <li><span class="when">2022</span> Summer research on a magneto-optical trap for AlF molecules (Dr Truppe's group, Imperial)</li>
-      <li><span class="when">2021</span> Quantum walk approach to the Shortest Vector Problem (Prof. Ling's group, Imperial)</li>
-    </ul>
-    <p style="margin-top:16px; color:var(--muted); font-size:15.5px;">
-      Tools: free-space and fibre optics, lasers, modulators, single-photon detectors,
-      oscilloscopes, AWGs, VNAs, PCB design. Python (instrumentation, ML in TensorFlow, large data), Rust, C family, Unix.
+    <p class="links98">
+      <a class="btn98 linkbtn" href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
+      <a class="btn98 linkbtn" href="https://github.com/adambrzosko">GitHub</a>
+      <a class="btn98 linkbtn" href="https://www.linkedin.com/in/adam-brzosko/">LinkedIn</a>
     </p>
-  </section>
+    <p class="hint">Double-click the icons on the desktop, or use the Start menu. <span class="construction">🚧 Under construction since 1998 🚧</span></p>
+    <p class="hint">You have visited this page <b id="visits">1</b> time(s).</p>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Ready</span></div>
+</section>
 
-  <section id="beyond">
-    <h2>Beyond the lab</h2>
-    <ul class="plain">
-      <li><span class="when">2022 - 25</span> Student investor at <strong>Creator Fund</strong>, a pre-seed deep-tech VC: technical due diligence and founder calls.</li>
-      <li><span class="when">2021 - 22</span> Student ambassador for <strong>Entrepreneur First</strong>, second Imperial cohort.</li>
-      <li><span class="when">2022</span> <strong>Polkadot Blockchain Academy</strong>, Cambridge, taught by Gavin Wood. One of 2 to 3 students among 55 software engineers from 18 countries.</li>
-      <li><span class="when">2021 - 22</span> Organiser of the <strong>LEOHack</strong> and <strong>Making for the Moon</strong> space hackathons, with partners including ESA BIC, BAE Systems and SpaceBit.</li>
-    </ul>
-    <p style="margin-top:16px; color:var(--muted); font-size:15.5px;">
-      Qualifications: Sailplane Pilot Licence (SPL), RYA Yachtmaster, BSAC scuba diver, full amateur radio licence.
-      Languages: Polish (native), English (fluent), Spanish (communicative), German (basic).
-    </p>
-  </section>
+<section class="win" id="win-research" data-win="research" data-title="Research" data-ico="folder" style="--w:560px; top:90px; left:180px" hidden aria-labelledby="t-research">
+  <div class="titlebar"><span class="ico ico-sm ico-folder" aria-hidden="true"></span><h2 id="t-research">Research</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    {% include sections/research.html %}
+  </div>
+  <div class="statusbar"><span class="bevel-in">Research</span></div>
+</section>
 
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>
-      I am looking for experimental and applied research roles in quantum technologies and AI for science,
-      and I am happy to relocate.
-    </p>
-    <p>
-      <!-- Replace with a long-lasting address before publishing: the cam.ac.uk address will stop working after graduation. -->
-      Email: <a href="mailto:ab2967@cam.ac.uk">ab2967@cam.ac.uk</a><br>
-      <a href="https://www.linkedin.com/in/adam-brzosko/">LinkedIn</a> ·
-      <a href="https://github.com/adambrzosko">GitHub</a> ·
-      <a href="https://scholar.google.com/citations?user=xOHOqhIAAAAJ">Google Scholar</a>
-    </p>
-  </section>
+<section class="win" id="win-publications" data-win="publications" data-title="Publications" data-ico="doc" style="--w:600px; top:140px; left:220px" hidden aria-labelledby="t-publications">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-publications">Publications</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    {% include sections/publications.html %}
+  </div>
+  <div class="statusbar"><span class="bevel-in">Publications</span></div>
+</section>
 
-</main>
+<section class="win" id="win-projects" data-win="projects" data-title="Projects" data-ico="folder" style="--w:640px; top:170px; left:250px" hidden aria-labelledby="t-projects">
+  <div class="titlebar"><span class="ico ico-sm ico-folder" aria-hidden="true"></span><h2 id="t-projects">Projects</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    {% include sections/projects.html %}
+  </div>
+  <div class="statusbar"><span class="bevel-in">Projects</span></div>
+</section>
 
-<footer>
-  <div class="wrap">&copy; 2026 Adam Brzosko</div>
-</footer>
+<section class="win" id="win-background" data-win="background" data-title="Background" data-ico="doc" style="--w:560px; top:200px; left:280px" hidden aria-labelledby="t-background">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-background">Background</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    {% include sections/background.html %}
+  </div>
+  <div class="statusbar"><span class="bevel-in">Background</span></div>
+</section>
 
-</body>
-</html>
+<section class="win" id="win-beyond" data-win="beyond" data-title="Beyond the lab" data-ico="doc" style="--w:560px; top:230px; left:300px" hidden aria-labelledby="t-beyond">
+  <div class="titlebar"><span class="ico ico-sm ico-doc" aria-hidden="true"></span><h2 id="t-beyond">Beyond the lab</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    {% include sections/beyond.html %}
+  </div>
+  <div class="statusbar"><span class="bevel-in">Beyond the lab</span></div>
+</section>
+
+<section class="win" id="win-hobbies" data-win="hobbies" data-title="Outside work" data-ico="folder" style="--w:620px; top:120px; left:330px" hidden aria-labelledby="t-hobbies">
+  <div class="titlebar"><span class="ico ico-sm ico-folder" aria-hidden="true"></span><h2 id="t-hobbies">Outside work</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    {% include sections/hobbies.html %}
+  </div>
+  <div class="statusbar"><span class="bevel-in">Outside work</span></div>
+</section>
+
+<section class="win" id="win-contact" data-win="contact" data-title="Contact" data-ico="mail" style="--w:460px; top:260px; left:360px" hidden aria-labelledby="t-contact">
+  <div class="titlebar"><span class="ico ico-sm ico-mail" aria-hidden="true"></span><h2 id="t-contact">Contact</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    {% include sections/contact.html %}
+  </div>
+  <div class="statusbar"><span class="bevel-in">Contact</span></div>
+</section>
+
+<section class="win" id="win-qkd" data-win="qkd" data-title="BB84.exe" data-ico="app" style="--w:560px; top:330px; left:560px" aria-labelledby="t-qkd">
+  <div class="titlebar"><span class="ico ico-sm ico-app" aria-hidden="true"></span><h2 id="t-qkd">BB84.exe</h2>
+    <div class="ctrls"><button class="btn98" data-act="min" aria-label="Minimise">_</button><button class="btn98" data-act="max" aria-label="Maximise">□</button><button class="btn98" data-act="close" aria-label="Close">×</button></div>
+  </div>
+  <div class="menubar" aria-hidden="true"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>H</u>elp</span></div>
+  <div class="win-body bevel-in">
+    <div class="qkd">
+      <canvas id="bb84" title="Click to pause or play"></canvas>
+      <div class="qkd-bar">
+        <span class="qkd-key" id="bb84-key"></span>
+        <span class="qkd-stat">Error rate <strong id="bb84-qber">0%</strong></span>
+        <button class="btn98" id="bb84-eve" type="button" aria-pressed="false">Add eavesdropper</button>
+      </div>
+      <p class="hint">Alice sends single photons in a random basis, Bob measures in a random basis, and they keep the bits where the bases match. An eavesdropper causes about 25% errors in the kept key.</p>
+    </div>
+  </div>
+  <div class="statusbar"><span class="bevel-in">Click the fibre to pause</span></div>
+</section>
